@@ -1,0 +1,766 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KOBRLA · Membership preview</title><style>/* CSS Variables */
+:root {
+    --color-primary: #0A1A2F; /* Deep Navy */
+    --color-accent: #C5A059; /* Muted Gold */
+    --color-accent-light: #E5C585;
+    --color-text-dark: #1F2937;
+    --color-text-light: #6B7280;
+    --color-white: #FFFFFF;
+    --color-bg-light: #F9FAFB;
+    
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', 'Noto Sans KR', sans-serif;
+    
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    
+    --transition: all 0.3s ease;
+}
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: auto;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text-dark);
+    line-height: 1.6;
+    background-color: var(--color-white);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Typography */
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    line-height: 1.2;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    font-family: var(--font-heading);
+    font-style: italic;
+    color: var(--color-accent);
+    font-size: 1.1rem;
+}
+
+/* Header */
+.header {
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: var(--shadow-sm);
+    padding: 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 0.8rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    order: 1;
+}
+
+.logo img {
+    height: 45px;
+    width: auto;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-text .en {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--color-primary);
+}
+
+.logo-text .ko {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 0.8rem;
+    background: var(--color-primary);
+    box-shadow: 50vw 0 0 var(--color-primary), -50vw 0 0 var(--color-primary);
+    order: 4;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+}
+
+.nav-list a {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: #fff;
+    position: relative;
+    display: block;
+    padding: 1rem 0;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+    color: var(--color-accent);
+}
+
+.nav-list a.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--color-accent);
+}
+
+.lang-switch {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin-left: auto;
+    padding-left: 1rem;
+    border-left: 1px solid #eee;
+    order: 2;
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--color-text-light);
+    font-size: 0.8rem;
+    padding: 0.35rem 0.2rem;
+}
+
+.lang-btn.active {
+    color: var(--color-primary);
+}
+
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    order: 3;
+    cursor: pointer;
+}
+
+/* Page Hero (Sub-pages) */
+.page-hero {
+    background: var(--color-primary);
+    color: var(--color-white);
+    padding: 6rem 0 3rem;
+    text-align: center;
+}
+
+.page-hero h1 {
+    font-size: 3rem;
+    color: var(--color-white);
+    margin-bottom: 0.5rem;
+}
+
+.page-hero p {
+    color: var(--color-accent);
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+/* Hero Section (Home) */
+.hero {
+    position: relative;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--color-primary);
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('hero-parliaments.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    z-index: 0;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 26, 47, 0.20); /* Light overlay keeps the background image bright */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: var(--color-white);
+    max-width: 900px;
+    padding: 2.5rem 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 10px;
+    background: rgba(10, 26, 47, 0.34);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    margin-bottom: 2rem;
+    color: var(--color-white);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.hero-title .ko {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 300;
+    font-size: 2rem;
+    opacity: 0.9;
+}
+
+.hero-subtitle-container {
+    margin-bottom: 2.5rem;
+}
+
+.hero-subtitle.motto {
+    font-size: 1.5rem;
+    color: var(--color-accent);
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.hero-subtitle.ko {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    border-radius: 4px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.btn-primary {
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-accent-light);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border-color: var(--color-white);
+    color: var(--color-white);
+    margin-left: 1rem;
+}
+.btn-outline.small {
+    padding: 0.5rem 1rem;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+    margin-left: 0;
+    font-size: 0.85rem;
+}
+
+.btn-outline:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+.btn-outline.small:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+/* Section Common */
+.section {
+    padding: 5rem 0;
+}
+.text-center { text-align: center; }
+.bg-light { background-color: var(--color-bg-light); }
+.p-4 { padding: 2rem; }
+.rounded { border-radius: 8px; }
+
+.section-line {
+    width: 60px;
+    height: 3px;
+    background-color: var(--color-accent);
+    margin: 1rem auto;
+}
+
+/* Features Grid (Home) */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.feature-card {
+    display: block;
+    background: var(--color-white);
+    padding: 2.5rem;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    text-align: center;
+}
+
+.feature-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-5px);
+    border-color: var(--color-accent);
+}
+
+.icon-wrapper {
+    font-size: 2.5rem;
+    color: var(--color-primary);
+    margin-bottom: 1.5rem;
+}
+
+/* Content Grids */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Content Blocks */
+.content-block {
+    margin-bottom: 4rem;
+}
+.content-block h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid var(--color-accent);
+    padding-left: 1rem;
+}
+
+/* Organizational Chart */
+.org-chart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+.org-level {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+.org-box {
+    background: var(--color-white);
+    border: 1px solid #ddd;
+    padding: 1rem 2rem;
+    border-radius: 4px;
+    min-width: 150px;
+    text-align: center;
+    font-weight: 500;
+    box-shadow: var(--shadow-sm);
+}
+.org-box.president {
+    background: var(--color-primary);
+    color: var(--color-white);
+    border-color: var(--color-primary);
+}
+
+/* Cards */
+.card-simple, .card-border, .card-colored {
+    padding: 1.5rem;
+    border-radius: 6px;
+}
+.card-simple {
+    background: #fff;
+    box-shadow: var(--shadow-sm);
+}
+.card-border {
+    background: #fff;
+    border: 1px solid #eee;
+    transition: var(--transition);
+}
+.card-border:hover {
+    border-color: var(--color-accent);
+}
+.card-colored {
+    background: var(--color-primary);
+    color: var(--color-white);
+}
+.card-colored h4 {
+    color: var(--color-accent);
+    margin-bottom: 0.5rem;
+}
+.card-simple h4, .card-border h3 {
+    margin-bottom: 0.5rem;
+    color: var(--color-primary);
+}
+
+/* Lists */
+.styled-list li, .check-list li, .bullet-list li {
+    margin-bottom: 0.5rem;
+    position: relative;
+    padding-left: 1.5rem;
+}
+.styled-list li::before {
+    content: "•";
+    color: var(--color-accent);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+.check-list li::before {
+    content: "✓";
+    color: var(--color-accent);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+.bullet-list.big li {
+    padding-left: 0;
+    list-style-type: disc;
+    list-style-position: inside;
+}
+
+.benefit-note {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    border-top: 1px solid #eee;
+    padding-top: 0.5rem;
+}
+
+/* Download List */
+.download-list {
+    display: grid;
+    gap: 1rem;
+}
+.download-item {
+    display: flex;
+    align-items: center;
+    background: var(--color-bg-light);
+    padding: 1rem;
+    border-radius: 6px;
+    gap: 1rem;
+}
+.download-item i {
+    font-size: 2rem;
+    color: #e74c3c;
+}
+.download-info {
+    flex: 1;
+}
+
+/* Contact Form */
+.contact-form-wrapper {
+    background: var(--color-white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow-md);
+}
+.form-group {
+    margin-bottom: 1.2rem;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+.form-group input, .form-group textarea, .form-group select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+}
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+.form-success {
+    margin-bottom: 1.25rem;
+    padding: 0.9rem 1rem;
+    border-left: 4px solid #2f855a;
+    border-radius: 4px;
+    background: #f0fff4;
+    color: #22543d;
+}
+
+.info-item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+.info-item i {
+    width: 40px;
+    height: 40px;
+    background: var(--color-bg-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-primary);
+}
+.social-links a {
+    font-size: 1.2rem;
+    color: var(--color-text-light);
+    margin-right: 1rem;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 4rem 0 2rem;
+    margin-top: auto;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-family: var(--font-heading);
+    /* font-size removed to let children control size */
+}
+
+.footer-logo img {
+    height: 40px;
+    width: auto;
+    border-radius: 50%; /* Clip white background corners */
+}
+
+.footer-logo .logo-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-logo .logo-text .en {
+    font-size: 1rem;
+    color: var(--color-white);
+    font-weight: 600;
+}
+
+.footer-logo .logo-text .ko {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+.footer-social {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.footer-social a {
+    color: rgba(255,255,255,0.7);
+    font-size: 1.2rem;
+}
+
+.footer-social a:hover {
+    color: var(--color-accent);
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.5);
+}
+
+.legal-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.45rem 1rem; margin-bottom: 0.8rem; }
+.legal-links a, .cookie-settings-link { color: rgba(255,255,255,0.82); font: inherit; text-decoration: underline; }
+.cookie-settings-link { padding: 0; border: 0; background: none; cursor: pointer; }
+.consent-panel { margin: 1.25rem 0; padding: 1rem; border: 1px solid #cbd5e0; border-radius: 6px; }
+.consent-panel legend { padding: 0 0.35rem; font-weight: 700; color: var(--color-primary); }
+.consent-option { display: flex; align-items: flex-start; gap: 0.65rem; margin: 0.7rem 0; line-height: 1.55; cursor: pointer; }
+.consent-option input { flex: 0 0 auto; width: 1.1rem; height: 1.1rem; margin-top: 0.25rem; }
+.consent-note { margin: 0.8rem 0 0; font-size: 0.85rem; color: #4a5568; }
+.legal-layout { display: grid; grid-template-columns: minmax(190px, 0.28fr) minmax(0, 1fr); gap: 3rem; padding-top: 3rem; padding-bottom: 4rem; }
+.legal-toc { position: sticky; top: 150px; align-self: start; display: flex; flex-direction: column; border-left: 3px solid var(--color-accent); }
+.legal-toc a { padding: 0.55rem 1rem; color: var(--color-primary); }
+.legal-copy section { scroll-margin-top: 155px; padding-bottom: 1.8rem; border-bottom: 1px solid #e2e8f0; margin-bottom: 2rem; }
+.legal-copy h2 { margin-bottom: 1rem; color: var(--color-primary); }
+.legal-copy h3 { margin: 1.2rem 0 0.5rem; }
+.legal-copy p, .legal-copy li { line-height: 1.75; }
+.policy-date { color: #4a5568; }
+.cookie-consent { position: fixed; z-index: 2000; left: 1rem; right: 1rem; bottom: 1rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; max-width: 1180px; margin: auto; padding: 1rem 1.2rem; background: #fff; color: #1a202c; border: 1px solid #cbd5e0; border-radius: 8px; box-shadow: 0 12px 35px rgba(0,0,0,.25); }
+.cookie-consent p { margin: 0.3rem 0 0; }
+.cookie-actions { display: flex; flex-wrap: wrap; gap: 0.55rem; flex: 0 0 auto; }
+.cookie-actions .btn { white-space: nowrap; padding: 0.65rem 0.9rem; }
+.cookie-modal { position: fixed; z-index: 2100; inset: 0; display: grid; place-items: center; padding: 1rem; background: rgba(10,26,47,.68); }
+.cookie-modal-card { position: relative; width: min(560px, 100%); padding: 1.5rem; background: white; border-radius: 8px; box-shadow: 0 18px 50px rgba(0,0,0,.3); }
+.cookie-close { position: absolute; top: 0.6rem; right: 0.8rem; border: 0; background: none; font-size: 1.8rem; cursor: pointer; }
+.cookie-toggle { display: flex; gap: 0.65rem; padding: 0.8rem 0; border-top: 1px solid #e2e8f0; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-container {
+        padding-top: 0.65rem;
+    }
+    
+    .logo { gap: 0.5rem; }
+    .logo img { height: 38px; }
+    .logo-text span { font-size: 0.82rem; }
+    
+    .nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 0.65rem;
+        padding: 0.4rem 0;
+    }
+    
+    .nav.nav-active {
+        display: flex;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        width: 100%;
+    }
+
+    .lang-switch {
+        margin-left: auto;
+        padding: 0 0.5rem;
+        border: 0;
+        width: auto;
+    }
+
+    .nav-list a { padding: 0.7rem 1rem; }
+    
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-content {
+        width: calc(100% - 1.5rem);
+        padding: 1.75rem 1rem;
+    }
+
+    /* Fixed backgrounds are unreliable on mobile; keep touch scrolling smooth. */
+    .hero-bg {
+        background-attachment: scroll;
+    }
+    
+    .hero-title .ko {
+        font-size: 1.5rem;
+    }
+    
+    .split-layout {
+        flex-direction: column;
+        gap: 3rem;
+    }
+    
+    .grid-2, .grid-3 {
+        grid-template-columns: 1fr;
+    }
+    .legal-layout { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 2rem; }
+    .legal-toc { position: static; }
+    .cookie-consent { align-items: stretch; flex-direction: column; }
+    .cookie-actions { width: 100%; }
+    .cookie-actions .btn { flex: 1 1 auto; }
+}
+
+body{font-size:16px}header{background:white;border-bottom:1px solid #ddd}.top{max-width:1200px;margin:auto;display:flex;align-items:center;gap:18px;padding:18px 24px}.top img{width:66px;height:66px;object-fit:contain}.brand{flex:1;font-family:Georgia,serif;color:#0A1A2F}.brand small{display:block;font-family:Arial;font-size:13px;color:#64748b}button{font:inherit;cursor:pointer;border:1px solid #d9dfe6;background:white;padding:10px 18px;color:#0A1A2F;border-radius:3px}button.active,.primary{background:#0A1A2F;color:white;border-color:#0A1A2F}.gold{background:#C5A059;color:#0A1A2F;border-color:#C5A059}nav{display:flex;gap:8px;flex-wrap:wrap;max-width:1200px;margin:auto;padding:0 24px 16px}nav button{border:0}.notice{background:#f5f0e5;padding:10px 24px;text-align:center;font-size:14px}.hero{background:#0A1A2F;color:white;padding:60px max(24px,calc((100% - 1152px)/2))}.hero h1{color:white;font-size:clamp(30px,4vw,50px);margin:16px 0 20px;max-width:900px}.hero p{color:#c9d3df;max-width:760px}.eyebrow{color:#C5A059;letter-spacing:3px;font-size:14px}.wrap{max-width:1200px;margin:auto;padding:36px 24px}h2{font-size:28px;margin-bottom:16px}h3{font-size:21px;margin-bottom:12px}p{margin:10px 0 18px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{border:1px solid #dce2e8;padding:26px;background:white}.card .tag{color:#886629;font-size:14px;margin-bottom:12px}.muted{color:#657182}.section{display:none}.section.active{display:block}.row{display:grid;grid-template-columns:1fr 1fr;gap:22px}label{display:block;margin:14px 0}input:not([type=checkbox]),select,textarea{width:100%;padding:12px;border:1px solid #bac5d1;background:white;font:inherit;margin-top:6px}textarea{min-height:95px}input[type=checkbox]{margin-right:9px;width:18px;height:18px;vertical-align:middle}.panel{background:#f7f9fb;border:1px solid #dce2e8;padding:26px;margin:24px 0}.steps{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:24px;color:#896b34}.avatar{height:100px;width:100px;background:#eef1f5;border-radius:50%;display:grid;place-items:center;font-size:32px;color:#94a0ae;margin-bottom:18px}details{border-bottom:1px solid #dce2e8;padding:16px 0}summary{cursor:pointer;font-weight:bold}footer{background:#0A1A2F;color:#c9d3df;padding:30px 24px;text-align:center;margin-top:40px}.result{padding:20px;border-left:4px solid #C5A059;margin-top:20px;background:#f5f0e5}.wide{grid-column:1/-1}ul.bullets{list-style:disc;padding-left:22px}table{border-collapse:collapse;width:100%}td,th{padding:14px;text-align:left;border-bottom:1px solid #ddd}@media(max-width:750px){.grid,.row{grid-template-columns:1fr}.hero{padding:36px 24px}.top{padding:12px 18px}.brand{font-size:14px}.top img{width:45px;height:45px}nav{gap:0;padding:0 10px 12px}nav button{font-size:14px;padding:9px}.wrap{padding:28px 18px}}
+.hero{display:block;height:auto;min-height:0;text-align:left;overflow:visible}.hero h1{max-width:900px}.section{padding:0}.top>*{min-width:0}.brand{overflow-wrap:anywhere}@media(max-width:750px){.top{gap:10px}.top button{padding:8px}.eyebrow{letter-spacing:1px}.panel{padding:18px}table{font-size:14px}td,th{padding:10px 6px}button{max-width:100%;white-space:normal}}
+</style><header><div class="top"><img src="kobrla-logo.jpg" alt="KOBRLA"><div class="brand">Korean British Lawyers Association<small data-ko="한영변호사협회" data-en="Collaboration and peace through law">한영변호사협회</small></div><button onclick="setLanguage('ko')">KO</button><button onclick="setLanguage('en')">EN</button></div><nav id="nav"></nav></header><div class="notice" data-ko="검토용 미리보기 · 실제 가입·계약·결제·정보 전송이 발생하지 않습니다." data-en="Design preview · No real application, contract, payment or data transmission."></div><div class="hero"><span class="eyebrow">COLLABORATIO ET PAX PER LEGEM</span><h1 data-ko="함께 참여하고, 법을 통해 연결합니다" data-en="Join our community. Build connections through law."></h1><p data-ko="회원가입에서 위원회 활동, 한영 법무연수와 전문직 협력까지. 여러분의 전문성과 관심을 협회의 활동으로 연결합니다." data-en="From membership and committee participation to UK–Korea training and professional collaboration. Turn your expertise into shared action."></p><button class="gold" onclick="show('join')" data-ko="회원가입 화면 보기" data-en="Explore membership"></button></div><main class="wrap">
+<section id="home" class="section active"><h2 data-ko="참여하는 협회, 함께 만드는 사업" data-en="A community shaped by its members"></h2><div class="grid"><article class="card"><div class="tag">MEMBERSHIP</div><h3 data-ko="회원으로 참여" data-en="Become a member"></h3><p data-ko="정관 확인, 신청, 회비 안내와 희망 위원회 선택을 한 곳에서." data-en="Review the constitution, apply and choose your committee in one place."></p><button onclick="show('join')" data-ko="가입 절차 보기" data-en="View application"></button></article><article class="card"><div class="tag">LEADERSHIP & COMMITTEES</div><h3 data-ko="운영진과 활동 팀" data-en="Meet the leadership"></h3><p data-ko="회장·부회장·이사의 담당 업무와 위원회별 프로젝트를 소개합니다." data-en="Explore leadership responsibilities and committee projects."></p><button onclick="show('team')" data-ko="운영진 소개" data-en="Leadership"></button></article><article class="card"><div class="tag">UK–KOREA EXCHANGE</div><h3 data-ko="연수와 협력" data-en="Training and collaboration"></h3><p data-ko="법조인·학생·전문직·기업이 함께하는 양국 교류 프로그램." data-en="Bilateral programmes for lawyers, students, professionals and businesses."></p><button onclick="show('programmes')" data-ko="프로그램 보기" data-en="Programmes"></button></article></div></section>
+<section id="join" class="section"><h2 data-ko="회원가입 및 온라인 약정" data-en="Membership application and agreement"></h2><div class="steps" data-ko="회원 유형 · 기본정보 · 활동 희망 · 약정 확인" data-en="Membership · Your details · Interests · Agreement"></div><form id="apply"><div class="row"><div><label><span data-ko="회원 유형" data-en="Membership category"></span><select id="tier"><option value="30" data-ko="정회원 · 연 £30" data-en="Full · £30/year"></option><option value="20" data-ko="준회원 · 연 £20" data-en="Associate · £20/year"></option><option value="5" data-ko="학생회원 · 연 £5" data-en="Student · £5/year"></option><option value="institution" data-ko="기관회원 · 별도 협의" data-en="Institutional · By agreement"></option></select></label><label><span data-ko="성명 (가상 정보로 시험해 주세요)" data-en="Name (use fictional details)"></span><input required autocomplete="off"></label><label><span data-ko="이메일" data-en="Email"></span><input type="email" required autocomplete="off"></label><label><span data-ko="소속 및 자격·전문 분야" data-en="Organisation, qualifications and expertise"></span><input></label></div><div><label><span data-ko="희망 활동 분야 — 실제 위원회 명칭은 정관 대조 후 확정" data-en="Preferred activity — committee names subject to constitution review"></span><select><option data-ko="교육·법무연수" data-en="Education and legal training"></option><option data-ko="국제·전문직·기업 협력" data-en="International and professional cooperation"></option><option data-ko="네트워킹·회원 지원" data-en="Networking and member support"></option><option data-ko="공익·지역사회 활동" data-en="Community and pro bono"></option></select></label><label><span data-ko="참여 역할·가능 시간·활동 계획" data-en="Preferred role, availability and plans"></span><textarea></textarea></label><label><span data-ko="공개 바이오 초안 (선택)" data-en="Public biography draft (optional)"></span><textarea></textarea></label><p class="muted" data-ko="사진 업로드·본인 확인·공개 승인은 실제 시스템 연동 단계에서 제공됩니다." data-en="Photo upload, identity review and publication approval will be added during integration."></p></div></div><div class="panel"><h3 data-ko="제출 전 확인" data-en="Review before submitting"></h3><p id="fee"></p><p data-ko="회원연도: 1월 1일~12월 31일. 최초 회비는 승인일 기준 잔여 일수로 계산하고 £ 단위로 내림합니다. 승인 전에는 출금하지 않습니다. 자동갱신·취소·환불 조건은 확정 약정에서 별도 확인합니다." data-en="Membership year: 1 January–31 December. The first fee is prorated from admission and rounded down to whole pounds. No collection before approval. Renewal, cancellation and refund terms require final confirmation."></p><details><summary data-ko="회원가입 약정 초안 읽기" data-en="Read draft membership agreement"></summary><p data-ko="신청자의 제출은 가입 청약이며, 권한 있는 협회 담당자의 승인 통지가 발송되면 약정이 성립합니다. 협회는 승인된 회원 유형에 따른 활동 기회를 공정하게 안내하고 개인정보와 회비를 관리합니다. 회원은 정확한 정보를 제출하고 정관·윤리규정을 준수하며 합의된 회비를 납부합니다. 별도 위임 없이 협회 명의로 계약하거나 지출할 수 없습니다. 취업·비자·사업 성과는 보장하지 않습니다. 탈퇴·환불·민원과 법정 권리를 포함한 최종 약정은 정관 및 계약 당사자 확인 후 확정합니다." data-en="Submission is an offer to join. The agreement forms when an authorised acceptance notice is sent. The association will fairly administer membership opportunities, data and subscriptions. Members must provide accurate information, observe the constitution and ethics rules, and pay agreed fees. Membership gives no authority to bind the association. Employment, visas and business outcomes are not guaranteed. Final cancellation, refund, complaints and statutory-rights provisions remain subject to review."></p></details><details><summary data-ko="정관 확인 — 원문 연결 준비 중" data-en="Constitution — authoritative document pending"></summary><p data-ko="이 미리보기는 정관 원문을 대체하지 않습니다. 실제 접수 개시 전 승인된 정관 전문·버전·다운로드를 연결합니다." data-en="This preview does not replace the constitution. The approved document and version must be linked before launch."></p></details><label><input required type="checkbox"><span data-ko="검토용 약정과 승인 시 회비 납부 조건을 확인했습니다. (시험용)" data-en="I have reviewed the draft terms and fee obligation on approval. (Demo)"></span></label><label><input type="checkbox"><span data-ko="사진·바이오 공개를 희망합니다. (선택·시험용)" data-en="I would like a public photo and biography. (Optional demo)"></span></label><label><input type="checkbox"><span data-ko="프로그램 홍보메일 수신을 희망합니다. (선택·시험용)" data-en="I would like programme emails. (Optional demo)"></span></label><p class="muted" data-ko="Direct Debit은 아직 연결되지 않았으며 은행정보를 입력받지 않습니다." data-en="Direct Debit is not connected. No bank details are collected."></p><button class="primary" type="submit" data-ko="가입 신청 흐름 시험 — 실제 제출 없음" data-en="Test application flow — no submission"></button><div id="result" role="status"></div></div></form></section>
+<section id="team" class="section"><h2 data-ko="운영진 및 위원회" data-en="Leadership and committees"></h2><p class="muted" data-ko="소개 화면의 구조 예시입니다. 성명·사진·임명·담당 업무는 확인 및 공개 동의 후 반영합니다." data-en="Layout examples only. Names, photos, appointments and responsibilities require confirmation and consent."></p><div class="grid"><article class="card"><div class="avatar">—</div><h3 data-ko="회장" data-en="Chair"></h3><div class="tag" data-ko="성명·사진 확인 후 게시" data-en="Name and photo pending"></div><p data-ko="협회 전체 방향·위원회 협업 조정" data-en="Overall direction and coordination"></p><p class="muted" data-ko="한영 바이오 · 전문 분야 · 담당 프로젝트 · 활동 계획" data-en="Biography · Expertise · Projects · Plans"></p></article><article class="card"><div class="avatar">—</div><h3 data-ko="담당 부회장" data-en="Responsible Vice-Chair"></h3><div class="tag" data-ko="성명·사진 확인 후 게시" data-en="Name and photo pending"></div><p data-ko="담당 위원회 사업·예산·실적 총괄" data-en="Committee plans, budgets and reporting"></p><p class="muted" data-ko="한영 바이오 · 전문 분야 · 담당 프로젝트 · 활동 계획" data-en="Biography · Expertise · Projects · Plans"></p></article><article class="card"><div class="avatar">—</div><h3 data-ko="이사·프로젝트 책임자" data-en="Director / Project Lead"></h3><div class="tag" data-ko="성명·사진 확인 후 게시" data-en="Name and photo pending"></div><p data-ko="전문 분야별 사업 기획·실행" data-en="Project design and delivery"></p><p class="muted" data-ko="한영 바이오 · 전문 분야 · 담당 프로젝트 · 활동 계획" data-en="Biography · Expertise · Projects · Plans"></p></article></div><div class="panel"><h3 data-ko="회원의 희망을 활동으로" data-en="Your interests, put into action"></h3><p data-ko="희망 분야 선택 · 담당자 배치 확인 · 프로젝트 책임자 지정 · 승인 범위에서 팀 자율 활동" data-en="Choose your interests · Confirm placement · Assign a project lead · Work within agreed authority"></p><button onclick="show('join')" data-ko="희망 활동 선택하기" data-en="Choose your interests"></button></div></section>
+<section id="programmes" class="section"><h2 data-ko="한영 연수·교류 및 기업 협력" data-en="UK–Korea training and collaboration"></h2><p data-ko="아래는 확대 제안 프로그램입니다. 일정·협력기관·비용이 확정된 모집 공고가 아닙니다." data-en="Proposed programme areas. Dates, partners and fees are not confirmed."></p><div class="grid"><article class="card"><div class="tag" data-ko="기획안" data-en="Proposed"></div><h3 data-ko="법학교육·차세대" data-en="Legal education"></h3><p data-ko="로스쿨·대학·멘토링" data-en="Law schools, universities and mentoring"></p><button onclick="show('join')" data-ko="관심 분야 선택" data-en="Register your interest"></button></article><article class="card"><div class="tag" data-ko="기획안" data-en="Proposed"></div><h3 data-ko="법률실무 연수" data-en="Legal practice"></h3><p data-ko="변호사·사내변호사" data-en="Lawyers and in-house counsel"></p><button onclick="show('join')" data-ko="관심 분야 선택" data-en="Register your interest"></button></article><article class="card"><div class="tag" data-ko="기획안" data-en="Proposed"></div><h3 data-ko="사법·검찰 교류" data-en="Judicial exchange"></h3><p data-ko="판사·검사·관련 기관" data-en="Judges, prosecutors and institutions"></p><button onclick="show('join')" data-ko="관심 분야 선택" data-en="Register your interest"></button></article><article class="card"><div class="tag" data-ko="기획안" data-en="Proposed"></div><h3 data-ko="전문직 협력" data-en="Professional exchange"></h3><p data-ko="법무사·변리사·회계사·공인중개사" data-en="Legal, patent, accounting and property professionals"></p><button onclick="show('join')" data-ko="관심 분야 선택" data-en="Register your interest"></button></article><article class="card"><div class="tag" data-ko="기획안" data-en="Proposed"></div><h3 data-ko="유학·연구" data-en="Study and research"></h3><p data-ko="대학·연구기관·경력 개발" data-en="Universities, research and careers"></p><button onclick="show('join')" data-ko="관심 분야 선택" data-en="Register your interest"></button></article><article class="card"><div class="tag" data-ko="기획안" data-en="Proposed"></div><h3 data-ko="기업·기관 협력" data-en="Business cooperation"></h3><p data-ko="시장 진출·투자·규제 교육" data-en="Market entry, investment and regulation"></p><button onclick="show('join')" data-ko="관심 분야 선택" data-en="Register your interest"></button></article></div></section>
+<section id="account" class="section"><h2 data-ko="회원 활동 공간" data-en="Member workspace"></h2><p class="muted" data-ko="가상 데이터로 보여드리는 내부 화면 예시입니다. 실제 회원 명부는 포함하지 않습니다." data-en="Illustrative internal view using sample content. No real member register is included."></p><div class="grid"><div class="card"><div class="tag">MY COMMITTEE</div><h3 data-ko="교육·연수 활동 그룹" data-en="Education and training group"></h3><p data-ko="희망 배치 확인 대기 (가상)" data-en="Placement pending (sample)"></p></div><div class="card"><div class="tag">SUBSCRIPTION</div><h3 data-ko="회비 납부 전" data-en="Payment pending"></h3><p data-ko="실제 결제·출금 없음" data-en="No real payment or collection"></p></div><div class="card"><div class="tag">PROFILE</div><h3 data-ko="프로필 비공개" data-en="Profile private"></h3><p data-ko="본인 확인·공개 동의 후 게시" data-en="Publish after review and consent"></p></div></div><div class="panel"><h3 data-ko="연간 사업 운영 일정" data-en="Annual planning cycle"></h3><table><tr><th data-ko="시기" data-en="Timing"></th><th data-ko="제출·심의" data-en="Action"></th></tr><tr><td>9/30</td><td data-ko="다음 연도 계획·예산 / 당해 중간 실적 / 전년도 확정 결산" data-en="Next-year plan and budget / current-year progress / prior-year final accounts"></td></tr><tr><td>10–11</td><td data-ko="사무국·재무 검토 및 이사회 심의" data-en="Secretariat, finance and board review"></td></tr><tr><td>12</td><td data-ko="총회에서 다음 연도 계획·예산 확정" data-en="General meeting approves next-year plan and budget"></td></tr><tr><td data-ko="연도 종료 후" data-en="After year-end"></td><td data-ko="최종 실적·결산 승인 절차" data-en="Final activity report and accounts approval"></td></tr></table></div></section></main><footer>Korean British Lawyers Association · KOBRLA<br><span data-ko="기존 브랜드 기반 개편 미리보기 · 정식 홈페이지 변경 없음" data-en="Preview based on existing branding · Official website unchanged"></span></footer><script>let L='ko';const labels={ko:['홈','회원가입','운영진·위원회','연수·협력','회원 활동'],en:['Home','Membership','Leadership','Programmes','Member area']};const ids=['home','join','team','programmes','account'];let current='home';function show(id){current=id;document.querySelectorAll('.section').forEach(x=>x.classList.toggle('active',x.id===id));nav();document.querySelector('main').scrollIntoView({behavior:'instant',block:'start'})}function nav(){const n=document.getElementById('nav');n.replaceChildren();ids.forEach((id,i)=>{const b=document.createElement('button');b.type='button';b.className=current===id?'active':'';b.textContent=labels[L][i];b.addEventListener('click',()=>show(id));n.appendChild(b)})}function fee(){let v=document.getElementById('tier').value;document.getElementById('fee').textContent=v==='institution'?(L==='ko'?'기관회비: 별도 협의 후 동의':'Institutional fee: subject to agreement'):(L==='ko'?'선택 유형의 기준 연회비: £':'Standard annual fee: £')+v}function setLanguage(l){L=l;document.documentElement.lang=l;document.querySelectorAll('[data-ko]').forEach(x=>x.textContent=x.dataset[l]);nav();fee();document.getElementById('result').innerHTML=''}document.getElementById('tier').onchange=fee;document.getElementById('apply').onsubmit=e=>{e.preventDefault();document.getElementById('result').className='result';document.getElementById('result').textContent=L==='ko'?'입력 확인 시험 완료. 실제 신청·승인·계약·결제·저장은 발생하지 않았습니다.':'Input check complete. No application, approval, contract, payment or storage occurred.'};setLanguage('ko');</script></html>
