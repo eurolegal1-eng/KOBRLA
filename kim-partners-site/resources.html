@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,8 +9,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Career support, governance information and legal education resources from KOBRLA.">
+    <link rel="canonical" href="https://kobrla.org/resources">
+    <meta property="og:title" content="Resources | KOBRLA">
+    <meta property="og:description" content="Career support, governance information and legal education resources from KOBRLA.">
+    <meta property="og:url" content="https://kobrla.org/resources">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kobrla.org/hero-parliaments.jpg">
+    <link rel="icon" href="kobrla-logo.jpg" type="image/jpeg">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="header">
         <div class="container header-container">
             <a href="index.html" class="logo">
@@ -22,21 +31,21 @@
             <div class="lang-switch">
                 <button class="lang-btn active">KO</button><span class="divider">|</span><button class="lang-btn">EN</button>
             </div>
-            <nav class="nav">
+            <nav class="nav" id="main-navigation" aria-label="Main navigation">
                 <ul class="nav-list">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="membership.html">Membership</a></li>
                     <li><a href="activities.html">Activities</a></li>
-                    <li><a href="resources.html" class="active">Resources</a></li>
+                    <li><a href="resources.html" class="active" aria-current="page">Resources</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-btn" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-controls="main-navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
         </div>
     </header>
 
-    <main class="page-content">
+    <main id="main-content" tabindex="-1" class="page-content">
         <section class="page-hero">
             <div class="container">
                 <h1>Resources</h1>
@@ -68,35 +77,36 @@
             </div>
 
             <div class="content-block">
-                <h2>Governance Documents</h2>
+                <h2 id="governance">Governance Documents</h2>
                 <div class="download-list">
                     <div class="download-item">
                         <i class="fas fa-file-pdf"></i>
                         <div class="download-info">
                             <h4>Articles of Association</h4>
-                            <p>Download the full KOBRLA Constitution.</p>
+                            <p>The approved version will be made available after confirmation.</p>
                         </div>
-                        <a href="#" class="btn btn-outline small">Download</a>
+                        <a href="contact.html" class="btn btn-outline small">Request information</a>
                     </div>
                     <div class="download-item">
                         <i class="fas fa-file-alt"></i>
                         <div class="download-info">
                             <h4>Code of Ethics</h4>
-                            <p>Standards of professional conduct for members.</p>
+                            <p>The approved code will be made available after confirmation.</p>
                         </div>
-                        <a href="#" class="btn btn-outline small">Download</a>
+                        <a href="contact.html" class="btn btn-outline small">Request information</a>
                     </div>
                 </div>
             </div>
 
             <div class="content-block bg-light p-4 rounded">
                 <h2>Privacy & Data Protection</h2>
-                <p>KOBRLA respects your privacy. We collect data for membership management and association activities strictly in accordance with our Articles (Chapter 7).</p>
+                <p>KOBRLA respects your privacy. Please see our Privacy Policy for details of how information is processed.</p>
                 <ul class="check-list">
                     <li>Right to access personal data</li>
                     <li>Right to rectification</li>
-                    <li>No third-party data sharing without consent</li>
+                    <li>Information is shared only on an appropriate lawful basis.</li>
                 </ul>
+                <a href="legal.html#privacy" class="btn btn-secondary">Privacy Policy</a>
             </div>
         </section>
     </main>
@@ -110,16 +120,13 @@
                         <span class="en">Korean British Lawyers Association</span>
                     </div>
                 </div>
-                <div class="footer-social">
-                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                </div>
             </div>
             <div class="footer-bottom">
             <nav class="legal-links" aria-label="Legal information">
                 <a href="legal.html#notice">Legal Notice</a><a href="legal.html#terms">Terms of Use</a><a href="legal.html#privacy">Privacy Policy</a><a href="legal.html#cookies">Cookie Notice</a><button type="button" class="cookie-settings-link" data-cookie-settings>Cookie Settings</button>
             </nav>
             <p>&copy; 2026 Korean British Lawyers Association. All rights reserved.</p>
+        </div>
         </div>
     </footer>
     <script src="main.js"></script>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kobrla.org/sitemap.xml

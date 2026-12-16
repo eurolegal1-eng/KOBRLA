@@ -1,0 +1,5 @@
+# Preserve legacy source in Git, but do not serve it as association content.
+/services /resources 301!
+/services.html /resources 301!
+/kim-partners-backup /resources 301!
+/kim-partners-backup/* /resources 301!

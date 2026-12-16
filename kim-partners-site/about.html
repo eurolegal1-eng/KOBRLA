@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,8 +9,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Our mission, independence, professional network and governance at the Korean British Lawyers Association.">
+    <link rel="canonical" href="https://kobrla.org/about">
+    <meta property="og:title" content="About | KOBRLA">
+    <meta property="og:description" content="Our mission, independence, professional network and governance at the Korean British Lawyers Association.">
+    <meta property="og:url" content="https://kobrla.org/about">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kobrla.org/hero-parliaments.jpg">
+    <link rel="icon" href="kobrla-logo.jpg" type="image/jpeg">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="header">
         <div class="container header-container">
             <a href="index.html" class="logo">
@@ -22,21 +31,21 @@
             <div class="lang-switch">
                 <button class="lang-btn active">KO</button><span class="divider">|</span><button class="lang-btn">EN</button>
             </div>
-            <nav class="nav">
+            <nav class="nav" id="main-navigation" aria-label="Main navigation">
                 <ul class="nav-list">
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="about.html" class="active" aria-current="page">About</a></li>
                     <li><a href="membership.html">Membership</a></li>
                     <li><a href="activities.html">Activities</a></li>
                     <li><a href="resources.html">Resources</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-btn" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-controls="main-navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
         </div>
     </header>
 
-    <main class="page-content">
+    <main id="main-content" tabindex="-1" class="page-content">
         <section class="page-hero">
             <div class="container">
                 <h1>About KOBRLA</h1>
@@ -55,7 +64,7 @@
                 <h2>Our Mission & Vision</h2>
                 <div class="split-layout">
                     <div>
-                        <p>Guided by our motto <strong>"Collaboratio et Pax per Legem"</strong>, KOBRLA is established to achieve the following objectives (Article 4 of Articles of Association):</p>
+                        <p>Guided by our motto "Collaboratio et Pax per Legem", KOBRLA pursues the following objectives:</p>
                         <ul class="styled-list">
                             <li>Facilitate exchange and networking among members.</li>
                             <li>Protect members' professional legal rights and promote welfare.</li>
@@ -87,6 +96,7 @@
                 </div>
 
                 <h3>Committees</h3>
+                <p>The following areas describe the Association’s intended committee work; appointments and programmes are subject to confirmation.</p>
                 <div class="grid-2">
                     <div class="card-simple">
                         <h4>Education Committee</h4>
@@ -98,7 +108,7 @@
                     </div>
                     <div class="card-simple">
                         <h4>Rights Protection Committee</h4>
-                        <p>Handling grievances and providing legal counsel for members.</p>
+                        <p>Supporting member welfare and appropriate handling of concerns.</p>
                     </div>
                     <div class="card-simple">
                         <h4>Ethics Committee</h4>
@@ -113,8 +123,8 @@
 
             <div class="content-block">
                 <h2>Ethics & Conduct</h2>
-                <p>KOBRLA members are bound by a strict Code of Ethics. We uphold professionalism, integrity, and mutual respect.</p>
-                <a href="#" class="btn btn-outline small">View Full Code of Ethics</a>
+                <p>KOBRLA promotes professionalism, integrity, independence and mutual respect.</p>
+                <a href="resources.html#governance" class="btn btn-outline small">Governance documents</a>
             </div>
         </section>
     </main>
@@ -128,16 +138,13 @@
                         <span class="en">Korean British Lawyers Association</span>
                     </div>
                 </div>
-                <div class="footer-social">
-                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                </div>
             </div>
             <div class="footer-bottom">
             <nav class="legal-links" aria-label="Legal information">
                 <a href="legal.html#notice">Legal Notice</a><a href="legal.html#terms">Terms of Use</a><a href="legal.html#privacy">Privacy Policy</a><a href="legal.html#cookies">Cookie Notice</a><button type="button" class="cookie-settings-link" data-cookie-settings>Cookie Settings</button>
             </nav>
             <p>&copy; 2026 Korean British Lawyers Association. All rights reserved.</p>
+        </div>
         </div>
     </footer>
     <script src="main.js"></script>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,8 +9,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Explore planned professional education, networking, community legal education and UK–Korea cooperation.">
+    <link rel="canonical" href="https://kobrla.org/activities">
+    <meta property="og:title" content="Activities | KOBRLA">
+    <meta property="og:description" content="Explore planned professional education, networking, community legal education and UK–Korea cooperation.">
+    <meta property="og:url" content="https://kobrla.org/activities">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kobrla.org/hero-parliaments.jpg">
+    <link rel="icon" href="kobrla-logo.jpg" type="image/jpeg">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="header">
         <div class="container header-container">
             <a href="index.html" class="logo">
@@ -22,21 +31,21 @@
             <div class="lang-switch">
                 <button class="lang-btn active">KO</button><span class="divider">|</span><button class="lang-btn">EN</button>
             </div>
-            <nav class="nav">
+            <nav class="nav" id="main-navigation" aria-label="Main navigation">
                 <ul class="nav-list">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="membership.html">Membership</a></li>
-                    <li><a href="activities.html" class="active">Activities</a></li>
+                    <li><a href="activities.html" class="active" aria-current="page">Activities</a></li>
                     <li><a href="resources.html">Resources</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-btn" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-controls="main-navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
         </div>
     </header>
 
-    <main class="page-content">
+    <main id="main-content" tabindex="-1" class="page-content">
         <section class="page-hero">
             <div class="container">
                 <h1>Activities</h1>
@@ -45,6 +54,7 @@
         </section>
 
         <section class="section container">
+            <p class="info-box">These are programme areas and intended activities, not a confirmed events calendar. Dates and participation details will be announced when arrangements are confirmed.</p>
             <div class="content-block">
                 <h2><i class="fas fa-graduation-cap"></i> Education & CPD</h2>
                 <div class="grid-2">
@@ -63,7 +73,7 @@
                 <h2><i class="fas fa-glass-cheers"></i> Networking</h2>
                 <div class="split-layout reverse">
                     <div class="image-wrapper">
-                        <img src="activities-gala.jpg" alt="KOBRLA Annual Gala" class="rounded shadow-md">
+                        <img src="activities-gala.jpg" alt="Professional networking event" class="rounded shadow-md">
                     </div>
                     <div>
                         <ul class="bullet-list big">
@@ -76,12 +86,12 @@
             </div>
 
             <div class="content-block">
-                <h2><i class="fas fa-hands-helping"></i> Public Interest & Pro Bono</h2>
+                <h2><i class="fas fa-hands-helping"></i> Public Interest & Community Education</h2>
                 <p>KOBRLA is committed to giving back to the community.</p>
                 <div class="grid-3">
                     <div class="card-colored">
-                        <h4>Legal Clinics</h4>
-                        <p>Free legal consultation sessions for the Korean community.</p>
+                        <h4>Community Legal Information</h4>
+                        <p>Bilingual general legal information sessions, not advice on individual cases.</p>
                     </div>
                     <div class="card-colored">
                         <h4>Social Support</h4>
@@ -93,7 +103,7 @@
                     </div>
                 </div>
             </div>
-        </section>
+        <div class="content-block"><h2>UK–Korea Cooperation</h2><div class="grid-2"><div class="card-simple"><h4>Next-generation programme</h4><p>Mentoring, career guidance and potential work experience and educational exchanges.</p></div><div class="card-simple"><h4>Business, legal and policy forum</h4><p>Independent discussion of legal, regulatory and policy issues affecting UK–Korea cooperation.</p></div></div><a href="contact.html?topic=partnership" class="btn btn-secondary">Discuss collaboration</a></div></section>
     </main>
 
     <footer class="footer">
@@ -105,16 +115,13 @@
                         <span class="en">Korean British Lawyers Association</span>
                     </div>
                 </div>
-                <div class="footer-social">
-                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                </div>
             </div>
             <div class="footer-bottom">
             <nav class="legal-links" aria-label="Legal information">
                 <a href="legal.html#notice">Legal Notice</a><a href="legal.html#terms">Terms of Use</a><a href="legal.html#privacy">Privacy Policy</a><a href="legal.html#cookies">Cookie Notice</a><button type="button" class="cookie-settings-link" data-cookie-settings>Cookie Settings</button>
             </nav>
             <p>&copy; 2026 Korean British Lawyers Association. All rights reserved.</p>
+        </div>
         </div>
     </footer>
     <script src="main.js"></script>

@@ -755,3 +755,32 @@ h1, h2, h3, h4 {
     .cookie-actions { width: 100%; }
     .cookie-actions .btn { flex: 1 1 auto; }
 }
+
+/* Phase-one accessibility and narrow-screen fixes */
+.skip-link { position:absolute; left:1rem; top:-10rem; z-index:3000; padding:.75rem 1rem; background:#fff; color:#112843; font-weight:700; }
+.skip-link:focus { top:1rem; }
+:focus-visible { outline:3px solid #b68a35; outline-offset:3px; }
+[id] { scroll-margin-top: 9rem; }
+.fee-calculator { margin-top:1.25rem; }
+.fee-calculator .grid-2 { margin-top:1rem; }
+.fee-calculator input, .fee-calculator select { width:100%; max-width:100%; }
+.fee-calculator output { font-size:1.5rem; color:var(--color-primary); }
+.cookie-modal-card { max-height:calc(100dvh - 2rem); overflow:auto; }
+@media (max-width: 768px) {
+    html:not(.js-enabled) .nav { display:flex; }
+    .header-container .logo { flex:1 1 60%; min-width:0; }
+    .logo-text .en { overflow-wrap:anywhere; }
+    .header-container .lang-switch { flex-shrink:0; }
+    .cookie-consent { max-height:75dvh; overflow:auto; }
+    .download-item { flex-wrap:wrap; }
+    .download-item .download-info { min-width:0; }
+}
+@media (max-width: 420px) {
+    .hero-title { font-size:1.8rem; }
+    .hero-title .ko { font-size:1.2rem; }
+    .hero-cta { flex-wrap:wrap; }
+    .lang-switch { gap:.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
+}

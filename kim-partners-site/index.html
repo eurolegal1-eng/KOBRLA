@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Korean British Lawyers Association (KOBRLA) | 한영변호사협회</title>
-    <meta name="description" content="Official website of KOBRLA. Bridging legal excellence between Korea and the UK.">
     
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,8 +15,17 @@
     
     <!-- Styles -->
     <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Independent UK–Korea legal professional network supporting education, mentoring, community legal information and professional exchange.">
+    <link rel="canonical" href="https://kobrla.org/">
+    <meta property="og:title" content="Korean British Lawyers Association | KOBRLA">
+    <meta property="og:description" content="Independent UK–Korea legal professional network supporting education, mentoring, community legal information and professional exchange.">
+    <meta property="og:url" content="https://kobrla.org/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kobrla.org/hero-parliaments.jpg">
+    <link rel="icon" href="kobrla-logo.jpg" type="image/jpeg">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="header">
         <div class="container header-container">
             <a href="index.html" class="logo">
@@ -31,9 +39,9 @@
                 <span class="divider">|</span>
                 <button class="lang-btn">EN</button>
             </div>
-            <nav class="nav">
+            <nav class="nav" id="main-navigation" aria-label="Main navigation">
                 <ul class="nav-list">
-                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="membership.html">Membership</a></li>
                     <li><a href="activities.html">Activities</a></li>
@@ -41,13 +49,13 @@
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-btn" aria-label="Toggle navigation">
+            <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-controls="main-navigation" aria-expanded="false">
                 <i class="fas fa-bars"></i>
             </button>
         </div>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
         <!-- Hero Section -->
         <section class="hero">
             <div class="hero-bg"></div>
@@ -55,11 +63,11 @@
             <div class="container hero-content">
                 <h1 class="hero-title">
                     <span class="en">Bridging Legal Excellence</span>
-                    <span class="ko">한국과 영국을 잇는 법률 전문가 네트워크</span>
+                    <span class="ko">A network for UK–Korea legal professionals</span>
                 </h1>
                 <div class="hero-subtitle-container">
                     <p class="hero-subtitle motto">"Collaboratio et Pax per Legem"</p>
-                    <p class="hero-subtitle ko">법을 통한 협력과 평화</p>
+                    <p class="hero-subtitle ko">Cooperation and peace through law</p>
                 </div>
                 <div class="hero-cta">
                     <a href="membership.html" class="btn btn-primary">Join KOBRLA</a>
@@ -107,7 +115,7 @@
                 </div>
                 <div class="news-list">
                     <article class="news-item">
-                        <span class="news-date">Coming Soon</span>
+                        
                         <div class="news-details">
                             <h4>Website Launch</h4>
                             <p>Welcome to the new official website of the Korean British Lawyers Association.</p>
@@ -126,10 +134,6 @@
                     <div class="logo-text">
                         <span class="en">Korean British Lawyers Association</span>
                     </div>
-                </div>
-                <div class="footer-social">
-                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
                 </div>
             </div>
             <div class="footer-links-grid">

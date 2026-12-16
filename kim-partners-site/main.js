@@ -214,7 +214,64 @@ document.addEventListener('DOMContentLoaded', () => {
         '© 2026 Korean British Lawyers Association. All rights reserved.': '© 2026 한영변호사협회. 모든 권리 보유.'
     };
 
+    Object.assign(translations, {
+    "Guided by our motto \"Collaboratio et Pax per Legem\", KOBRLA pursues the following objectives:": "KOBRLA는 “법을 통한 협력과 평화”라는 기치 아래 다음 목적을 추구합니다.",
+    "The following areas describe the Association’s intended committee work; appointments and programmes are subject to confirmation.": "다음은 협회 위원회의 예정된 활동 분야입니다. 위원 선임 및 프로그램은 별도 확정을 거칩니다.",
+    "Supporting member welfare and appropriate handling of concerns.": "회원의 권익 보호와 적절한 고충 처리를 지원합니다.",
+    "KOBRLA promotes professionalism, integrity, independence and mutual respect.": "KOBRLA는 전문성, 청렴성, 독립성 및 상호 존중의 원칙을 지향합니다.",
+    "Governance documents": "협회 운영자료",
+    "Estimate your first-year fee": "첫해 회비 계산기",
+    "Illustrative estimate only; your actual admission date and fee will be confirmed by the Association.": "참고용 예상 금액입니다. 실제 가입일과 회비는 협회에서 확정합니다.",
+    "Membership category": "회원 유형",
+    "Expected admission date": "예상 가입일",
+    "Estimated first-year fee:": "예상 첫해 회비:",
+    "Membership applications are subject to approval under the Association’s Constitution. The membership year runs from 1 January to 31 December and renews on 1 January.": "회원가입은 협회 정관에 따른 승인을 거칩니다. 회원연도는 1월 1일부터 12월 31일까지이며 매년 1월 1일 갱신됩니다.",
+    "First-year fee = annual fee × calendar days remaining (including the admission date) ÷ actual days in that year (365 or 366). Discard the fractional pound; a result below £1 is £0.": "첫해 회비 = 연회비 × (가입일을 포함한 12월 31일까지의 남은 일수) ÷ 해당 연도의 총일수(365일 또는 366일). 소수점 이하를 절사하며 £1 미만이면 £0입니다.",
+    "Payment due dates, cancellation and refund terms will be confirmed before payment. A standing order is optional after receiving verified Association bank details. Institutional membership fees are agreed separately. This website does not collect payments.": "납부기한, 탈퇴 및 환불 조건은 납부 전에 안내합니다. 확인된 협회 계좌 정보를 받은 뒤 자동이체(Standing Order)를 선택할 수 있습니다. 기관회원 회비는 별도 협의하며 웹사이트에서 결제받지 않습니다.",
+    "Request a welfare contact →": "회원 권익 보호 담당자 연락 요청 →",
+    "Members may request contact about discrimination, harassment or unfair treatment. Please use the general enquiry form only to request a suitable channel for a discussion; do not include sensitive allegations, documents or confidential client information.": "회원은 차별, 괴롭힘 또는 부당대우 관련 연락을 요청할 수 있습니다. 일반 문의 양식에는 별도 연락 요청만 남기고 민감한 신고 내용, 문서 또는 의뢰인 비밀정보는 입력하지 마십시오.",
+    "These are programme areas and intended activities, not a confirmed events calendar. Dates and participation details will be announced when arrangements are confirmed.": "아래는 사업 분야와 추진 예정 활동입니다. 확정된 행사 일정은 아니며 세부 일정과 참여 방법은 확정 후 공지합니다.",
+    "Community Legal Information": "지역사회 법률정보",
+    "Bilingual general legal information sessions, not advice on individual cases.": "개별 사건 자문이 아닌 이중언어 일반 법률정보 세미나입니다.",
+    "Public Interest & Community Education": "공익 및 지역사회 법률교육",
+    "UK–Korea Cooperation": "한영 국제협력",
+    "Next-generation programme": "차세대 법조인 프로그램",
+    "Mentoring, career guidance and potential work experience and educational exchanges.": "멘토링, 진로지원 및 실무 경험·교육 교류 기회를 추진합니다.",
+    "Business, legal and policy forum": "비즈니스·법률·정책 포럼",
+    "Independent discussion of legal, regulatory and policy issues affecting UK–Korea cooperation.": "한영 협력 관련 법률·규제·정책 현안을 독립적으로 논의합니다.",
+    "Discuss collaboration": "협력 문의",
+    "The approved version will be made available after confirmation.": "확정된 정관은 승인 확인 후 공개할 예정입니다.",
+    "The approved code will be made available after confirmation.": "승인된 윤리규정은 확정 후 공개할 예정입니다.",
+    "Request information": "자료 문의",
+    "KOBRLA respects your privacy. Please see our Privacy Policy for details of how information is processed.": "KOBRLA는 개인정보를 존중합니다. 자세한 개인정보 처리 내용은 개인정보처리방침을 확인하십시오.",
+    "Information is shared only on an appropriate lawful basis.": "개인정보는 적절한 적법 근거가 있는 경우에만 공유됩니다.",
+    "Welfare / grievance contact request": "회원 권익·고충 관련 연락 요청",
+    "For welfare concerns, leave only a request for contact. Do not provide sensitive details, documents or client information.": "권익·고충 사항은 연락 요청만 남겨 주십시오. 민감한 내용, 문서 또는 의뢰인 정보는 입력하지 마십시오.",
+    "If the form is unavailable, email": "양식 이용이 어려우면 이메일로 연락해 주십시오:",
+    "Thank you": "감사합니다",
+    "If you have just sent an enquiry, thank you for contacting KOBRLA. This page is not confirmation of membership approval or payment.": "방금 문의를 보내셨다면 KOBRLA에 연락해 주셔서 감사합니다. 이 페이지는 회원 승인이나 회비 납부 확인서가 아닙니다.",
+    "If you do not receive a reply, please contact": "회신을 받지 못한 경우 다음 이메일로 연락해 주십시오:",
+    "Skip to main content": "본문으로 바로가기",
+    "Toggle navigation": "메뉴 열기/닫기",
+    "Main navigation": "주 메뉴",
+    "Language selection": "언어 선택",
+    "Legal information": "법적 안내",
+    "KOBRLA Logo": "한영변호사협회 로고",
+    "KOBRLA Logo Small": "한영변호사협회 로고",
+    "KOBRLA Members Meeting": "협회 회원 모임",
+    "Professional networking event": "전문가 교류 행사",
+    "Korean British Lawyers Association (“KOBRLA”) is an independent, non-profit, unincorporated association established and governed under its Constitution. It is not a company, registered charity or statutory legal regulator. It promotes legal, educational and professional cooperation between the United Kingdom and the Republic of Korea. Contact:": "한영변호사협회(“KOBRLA”)는 정관에 따라 설립·운영되는 독립적인 비영리 비법인협회입니다. 회사, 등록 자선단체 또는 법정 법률규제기관이 아닙니다. 영국과 대한민국 간 법률·교육·전문 분야의 협력을 증진합니다. 문의:"
+});
+
+    Object.assign(translations, {
+        'Bridging Legal Excellence': '법률 전문성으로 한국과 영국을 잇습니다',
+        'A network for UK–Korea legal professionals': '한국과 영국을 잇는 법률 전문가 네트워크',
+        'Cooperation and peace through law': '법을 통한 협력과 평화'
+    });
     const normalize = value => value.replace(/\s+/g, ' ').trim();
+    document.documentElement.classList.add('js-enabled');
+    const stored = key => { try { return localStorage.getItem(key); } catch { return null; } };
+    const save = (key,value) => { try { localStorage.setItem(key,value); } catch {} };
     const textNodes = [];
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
         acceptNode(node) {
@@ -228,7 +285,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     while (walker.nextNode()) {
         const node = walker.currentNode;
-        textNodes.push({ node, original: normalize(node.nodeValue) });
+        textNodes.push({ node, original: node.nodeValue, key: normalize(node.nodeValue) });
     }
 
     const nav = document.querySelector('.nav');
@@ -248,27 +305,37 @@ document.addEventListener('DOMContentLoaded', () => {
         switcher.setAttribute('aria-label', 'Language selection');
     }
 
+    const attrTranslations = [...document.querySelectorAll('[aria-label], img[alt]')].flatMap(el =>
+        ['aria-label','alt'].filter(attr=>el.hasAttribute(attr)).map(attr=>[el,attr,el.getAttribute(attr)]));
+    let currentLanguage = 'en';
+    let refreshDynamic = () => {};
+    const koreanTitles = {'index':'한영변호사협회','about':'협회소개','membership':'회원가입','activities':'주요사업','resources':'자료실','contact':'문의','legal':'법적 고지 및 개인정보 보호','thank-you':'감사합니다'};
     const setLanguage = language => {
+        language = language === 'en' ? 'en' : 'ko';
+        currentLanguage = language;
         document.documentElement.lang = language;
         document.body.classList.toggle('lang-ko', language === 'ko');
-        textNodes.forEach(({ node, original }) => {
-            if (language === 'ko' && translations[original]) node.nodeValue = translations[original];
-            else node.nodeValue = original;
+        textNodes.forEach(({ node, original, key }) => {
+            const translated = language === 'ko' && Object.hasOwn(translations,key) ? translations[key] : null;
+            node.nodeValue = translated === null ? original : original.match(/^\s*/)[0] + translated + original.match(/\s*$/)[0];
         });
+        attrTranslations.forEach(([el,attr,original]) => el.setAttribute(attr, language === 'ko' && translations[original] ? translations[original] : original));
         document.querySelectorAll('.lang-btn').forEach(button => {
             const active = button.dataset.lang === language;
             button.classList.toggle('active', active);
             button.setAttribute('aria-pressed', String(active));
         });
-        document.title = language === 'ko' ? '한영변호사협회 | KOBRLA' : originalTitle;
-        localStorage.setItem('kobrla-language', language);
+        const page = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
+        document.title = language === 'ko' ? (koreanTitles[page] || '한영변호사협회') + ' | KOBRLA' : originalTitle;
+        save('kobrla-language', language);
+        refreshDynamic();
     };
 
     document.querySelectorAll('.lang-btn').forEach(button => {
         button.addEventListener('click', () => setLanguage(button.dataset.lang));
     });
 
-    setLanguage(localStorage.getItem('kobrla-language') || 'ko');
+    setLanguage(stored('kobrla-language') || 'ko');
 
     const mobileBtn = document.querySelector('.mobile-menu-btn');
     const closeMobileMenu = () => {
@@ -294,6 +361,9 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && nav.classList.contains('nav-active')) { closeMobileMenu(); mobileBtn.focus(); }
+        });
         nav.querySelectorAll('.nav-list a').forEach(link => {
             link.addEventListener('click', closeMobileMenu);
         });
@@ -303,20 +373,44 @@ document.addEventListener('DOMContentLoaded', () => {
         anchor.addEventListener('click', event => {
             const targetId = anchor.getAttribute('href');
             if (targetId === '#') return;
-            event.preventDefault();
             closeMobileMenu();
-            document.querySelector(targetId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
     });
 
-    const contactForm = document.querySelector('.contact-form');
-    const successMessage = contactForm?.querySelector('.form-success');
-    if (successMessage && new URLSearchParams(window.location.search).get('success') === 'true') {
-        successMessage.textContent = document.documentElement.lang === 'ko'
-            ? '문의가 정상적으로 접수되었습니다. 빠른 시일 내에 회신드리겠습니다.'
-            : 'Your message has been received. We will respond as soon as possible.';
-        successMessage.hidden = false;
-        window.history.replaceState({}, document.title, window.location.pathname);
+    const subject = document.getElementById('subject');
+    const topic = new URLSearchParams(location.search).get('topic');
+    const mappedTopic = {membership:'Membership Application', welfare:'Welfare / grievance contact request', partnership:'Partnership Proposal'}[topic];
+    if (subject && mappedTopic) subject.value = mappedTopic;
+    const membershipCategory = document.getElementById('membership-category');
+    if (subject && membershipCategory) {
+        const updateRequired = () => { membershipCategory.required = subject.value === 'Membership Application'; };
+        subject.addEventListener('change', updateRequired);
+        updateRequired();
+    }
+    const feeDate = document.getElementById('admission-date');
+    const feeCategory = document.getElementById('fee-category');
+    const feeResult = document.getElementById('fee-result');
+    const feeDays = document.getElementById('fee-days');
+    const updateFee = () => {
+        if (!feeDate || !feeCategory || !feeResult) return;
+        const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(feeDate.value);
+        if (!match || !feeDate.validity.valid) { feeResult.textContent = '—'; feeDays.textContent = ''; return; }
+        const [year, month, day] = match.slice(1).map(Number);
+        const start = Date.UTC(year,0,1);
+        const next = Date.UTC(year+1,0,1);
+        const admission = Date.UTC(year,month-1,day);
+        const total = (next-start)/86400000;
+        const remaining = (next-admission)/86400000;
+        const fee = Math.floor(Number(feeCategory.value)*remaining/total);
+        feeResult.textContent = '£'+fee;
+        feeDays.textContent = currentLanguage === 'ko' ? '남은 일수: '+remaining+'일 / 총 '+total+'일' : 'Days remaining: '+remaining+' / '+total;
+    };
+    if (feeDate) {
+        const date = new Date();
+        feeDate.value = [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+        feeDate.addEventListener('input',updateFee);
+        feeCategory.addEventListener('change',updateFee);
+        updateFee();
     }
 
     const cookieKey = 'kobrla-cookie-preferences';
@@ -327,15 +421,20 @@ document.addEventListener('DOMContentLoaded', () => {
         title: 'Cookie choices', message: 'We use essential storage to operate this site. Optional analytics cookies are used only with your consent.',
         essential: 'Essential only', accept: 'Accept all', settings: 'Settings', save: 'Save choices', analytics: 'Allow optional analytics cookies', close: 'Close'
     };
+    let choiceSaved = false;
+    let cookieOpener = null;
+    const closeCookieModal = () => { document.querySelector('.cookie-modal')?.remove(); cookieOpener?.focus(); };
     const saveCookieChoice = analytics => {
-        localStorage.setItem(cookieKey, JSON.stringify({ essential: true, analytics, updated: new Date().toISOString() }));
+        choiceSaved = true;
+        save(cookieKey, JSON.stringify({ essential: true, analytics, updated: new Date().toISOString() }));
         document.querySelector('.cookie-consent')?.remove();
-        document.querySelector('.cookie-modal')?.remove();
+        closeCookieModal();
     };
     const openCookieSettings = () => {
         document.querySelector('.cookie-modal')?.remove();
+        cookieOpener = document.activeElement;
         const text = cookieText();
-        const saved = JSON.parse(localStorage.getItem(cookieKey) || 'null');
+        let saved = null; try { saved = JSON.parse(stored(cookieKey) || 'null'); } catch {}
         const modal = document.createElement('div');
         modal.className = 'cookie-modal';
         modal.setAttribute('role', 'dialog');
@@ -343,13 +442,20 @@ document.addEventListener('DOMContentLoaded', () => {
         modal.setAttribute('aria-labelledby', 'cookie-modal-title');
         modal.innerHTML = `<div class="cookie-modal-card"><button type="button" class="cookie-close" aria-label="${text.close}">&times;</button><h2 id="cookie-modal-title">${text.title}</h2><p>${text.message}</p><label class="cookie-toggle"><input type="checkbox" disabled checked> <span>${document.documentElement.lang === 'ko' ? '필수 쿠키 및 저장기술 (항상 사용)' : 'Essential cookies and storage (always active)'}</span></label><label class="cookie-toggle"><input id="cookie-analytics" type="checkbox" ${saved?.analytics ? 'checked' : ''}> <span>${text.analytics}</span></label><div class="cookie-actions"><button type="button" class="btn btn-secondary cookie-essential">${text.essential}</button><button type="button" class="btn btn-primary cookie-save">${text.save}</button></div></div>`;
         document.body.appendChild(modal);
-        modal.querySelector('.cookie-close').addEventListener('click', () => modal.remove());
+        modal.querySelector('.cookie-close').addEventListener('click', closeCookieModal);
+        modal.addEventListener('keydown', event => {
+            if (event.key === 'Escape') { event.preventDefault(); closeCookieModal(); }
+            if (event.key !== 'Tab') return;
+            const focusable = [...modal.querySelectorAll('button, input:not([disabled])')];
+            if (event.shiftKey && document.activeElement === focusable[0]) { event.preventDefault(); focusable.at(-1).focus(); }
+            else if (!event.shiftKey && document.activeElement === focusable.at(-1)) { event.preventDefault(); focusable[0].focus(); }
+        });
         modal.querySelector('.cookie-essential').addEventListener('click', () => saveCookieChoice(false));
         modal.querySelector('.cookie-save').addEventListener('click', () => saveCookieChoice(modal.querySelector('#cookie-analytics').checked));
         modal.querySelector('.cookie-close').focus();
     };
     const showCookieBanner = () => {
-        if (localStorage.getItem(cookieKey) || document.querySelector('.cookie-consent')) return;
+        if (stored(cookieKey) || document.querySelector('.cookie-consent') || choiceSaved) return;
         const text = cookieText();
         const banner = document.createElement('aside');
         banner.className = 'cookie-consent';
@@ -361,5 +467,9 @@ document.addEventListener('DOMContentLoaded', () => {
         banner.querySelector('.cookie-open-settings').addEventListener('click', openCookieSettings);
     };
     document.querySelectorAll('[data-cookie-settings]').forEach(button => button.addEventListener('click', openCookieSettings));
+    refreshDynamic = () => {
+        updateFee();
+        if (document.querySelector('.cookie-consent')) { document.querySelector('.cookie-consent').remove(); showCookieBanner(); }
+    };
     showCookieBanner();
 });

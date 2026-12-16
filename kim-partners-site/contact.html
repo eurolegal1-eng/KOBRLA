@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,8 +9,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Contact the Korean British Lawyers Association about membership, events and professional collaboration.">
+    <link rel="canonical" href="https://kobrla.org/contact">
+    <meta property="og:title" content="Contact | KOBRLA">
+    <meta property="og:description" content="Contact the Korean British Lawyers Association about membership, events and professional collaboration.">
+    <meta property="og:url" content="https://kobrla.org/contact">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kobrla.org/hero-parliaments.jpg">
+    <link rel="icon" href="kobrla-logo.jpg" type="image/jpeg">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="header">
         <div class="container header-container">
             <a href="index.html" class="logo">
@@ -22,21 +31,21 @@
             <div class="lang-switch">
                 <button class="lang-btn active">KO</button><span class="divider">|</span><button class="lang-btn">EN</button>
             </div>
-            <nav class="nav">
+            <nav class="nav" id="main-navigation" aria-label="Main navigation">
                 <ul class="nav-list">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="membership.html">Membership</a></li>
                     <li><a href="activities.html">Activities</a></li>
                     <li><a href="resources.html">Resources</a></li>
-                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-btn" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-controls="main-navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
         </div>
     </header>
 
-    <main class="page-content">
+    <main id="main-content" tabindex="-1" class="page-content">
         <section class="page-hero">
             <div class="container">
                 <h1>Contact Us</h1>
@@ -65,28 +74,16 @@
                             <p>www.kobrla.org</p>
                         </div>
                     </div>
-
-                    <div class="info-item">
-                        <i class="fas fa-share-alt"></i>
-                        <div>
-                            <h4>Social Media</h4>
-                            <div class="social-links">
-                                <a href="#"><i class="fab fa-linkedin"></i></a>
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-facebook"></i></a>
-                            </div>
-                        </div>
-                    </div>
                 </div>
                 
                 <div class="contact-form-wrapper">
                     <h3>Send us a Message</h3>
-                    <form class="contact-form" name="contact" method="POST" action="contact.html?success=true" data-netlify="true" netlify-honeypot="bot-field">
+                    <form class="contact-form" name="contact" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
                         <input type="hidden" name="form-name" value="contact">
                         <p class="form-honeypot" hidden>
                             <label>Do not fill this out: <input name="bot-field"></label>
                         </p>
-                        <div class="form-success" role="status" aria-live="polite" hidden></div>
+                        
                         <div class="form-group">
                             <label for="name">Name</label>
                             <input type="text" id="name" name="name" autocomplete="name" required>
@@ -100,7 +97,7 @@
                             <select id="subject" name="subject">
                                 <option value="General Inquiry">General Inquiry</option>
                                 <option value="Membership Application">Membership Application</option>
-                                <option value="Grievance Report (Confidential)">Grievance Report (Confidential)</option>
+                                <option value="Welfare / grievance contact request">Welfare / grievance contact request</option>
                                 <option value="Partnership Proposal">Partnership Proposal</option>
                             </select>
                         </div>
@@ -131,13 +128,14 @@
                         </div>
                         <div class="form-group">
                             <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <p class="consent-note" id="message-guidance">For welfare concerns, leave only a request for contact. Do not provide sensitive details, documents or client information.</p>
+                            <textarea id="message" name="message" rows="5" maxlength="3000" required aria-describedby="message-guidance"></textarea>
                         </div>
                         <fieldset class="consent-panel">
                             <legend>Privacy choices</legend>
                             <label class="consent-option" for="privacy-consent">
                                 <input type="checkbox" id="privacy-consent" name="privacy_consent" value="Agreed" required>
-                                <span><strong>Required:</strong> I have read the <a href="legal.html#privacy" target="_blank">Privacy Policy</a> and agree that KOBRLA may use my information to respond to this enquiry.</span>
+                                <span><strong>Required:</strong> I have read the <a href="legal.html#privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and agree that KOBRLA may use my information to respond to this enquiry.</span>
                             </label>
                             <label class="consent-option" for="marketing-consent">
                                 <input type="checkbox" id="marketing-consent" name="marketing_consent" value="Opted in">
@@ -146,6 +144,7 @@
                             <p class="consent-note">Please do not include unnecessary sensitive or confidential information. Submitting this form does not create a solicitor-client relationship.</p>
                         </fieldset>
                         <button type="submit" class="btn btn-primary">Send Message</button>
+                        <p class="consent-note">If the form is unavailable, email <a href="mailto:admin@kobrla.org">admin@kobrla.org</a>.</p>
                     </form>
                 </div>
             </div>
@@ -161,10 +160,6 @@
                         <span class="en">Korean British Lawyers Association</span>
                     </div>
                 </div>
-                <div class="footer-social">
-                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                </div>
             </div>
             <div class="footer-bottom">
             <nav class="legal-links" aria-label="Legal information">
@@ -175,6 +170,7 @@
                 <button type="button" class="cookie-settings-link" data-cookie-settings>Cookie Settings</button>
             </nav>
             <p>&copy; 2026 Korean British Lawyers Association. All rights reserved.</p>
+        </div>
         </div>
     </footer>
     <script src="main.js"></script>
