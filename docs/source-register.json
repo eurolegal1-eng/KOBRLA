@@ -1,0 +1,14 @@
+{
+  "project": "KOBRLA",
+  "netlify_project": "papaya-druid-6d031f",
+  "netlify_site_id": "82ed0d1b-d887-43e8-b034-33a2530607c8",
+  "production": "https://kobrla.org",
+  "repository": "https://github.com/eurolegal1-eng/KOBRLA",
+  "production_commit_observed": "fef352030e60596939269c0eba0fc67ab508e604",
+  "source_root": "kim-partners-site",
+  "existing_form": "contact",
+  "repository_permission": "write access verified after reconnection",
+  "notion_status": "block-limit; no workspace created",
+  "payments": "not connected",
+  "publication": "not deployed"
+}

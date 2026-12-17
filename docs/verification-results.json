@@ -1,0 +1,89 @@
+{
+  "ui": {
+    "passed": 31,
+    "checks": [
+      "Initialization no errors",
+      "Five navigation buttons",
+      "Menu home",
+      "Menu join",
+      "Menu team",
+      "Menu programmes",
+      "Menu account",
+      "CTA join",
+      "CTA team",
+      "CTA programmes",
+      "CTA join",
+      "CTA join",
+      "CTA join",
+      "CTA join",
+      "CTA join",
+      "CTA join",
+      "CTA join",
+      "English content and original menu",
+      "Korean content and persistence",
+      "Required fields reject empty form",
+      "Email invalid",
+      "Fee 30",
+      "Fee 20",
+      "Fee 5",
+      "Fee institution",
+      "Mandatory agreement blocks progression",
+      "Optional consents not required",
+      "Demo submit no real contract",
+      "Original mobile navigation toggle",
+      "No inline undefined handlers",
+      "No form transmission attributes"
+    ],
+    "errors": [],
+    "limits": [
+      "DOM emulation only; not a rendered desktop/mobile browser",
+      "No real database, email, payment or contract acceptance tested"
+    ]
+  },
+  "http": [
+    {
+      "url": "https://deploy-preview-1--papaya-druid-6d031f.netlify.app/about.html",
+      "status": 200
+    },
+    {
+      "url": "https://deploy-preview-1--papaya-druid-6d031f.netlify.app/activities.html",
+      "status": 200
+    },
+    {
+      "url": "https://deploy-preview-1--papaya-druid-6d031f.netlify.app/contact.html",
+      "status": 200
+    },
+    {
+      "url": "https://deploy-preview-1--papaya-druid-6d031f.netlify.app/index.html",
+      "status": 200
+    },
+    {
+      "url": "https://deploy-preview-1--papaya-druid-6d031f.netlify.app/kobrla-logo.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://deploy-preview-1--papaya-druid-6d031f.netlify.app/legal.html",
+      "status": 200
+    },
+    {
+      "url": "https://deploy-preview-1--papaya-druid-6d031f.netlify.app/main.js",
+      "status": 200
+    },
+    {
+      "url": "https://deploy-preview-1--papaya-druid-6d031f.netlify.app/membership.html",
+      "status": 200
+    },
+    {
+      "url": "https://deploy-preview-1--papaya-druid-6d031f.netlify.app/resources.html",
+      "status": 200
+    },
+    {
+      "url": "https://deploy-preview-1--papaya-druid-6d031f.netlify.app/style.css",
+      "status": 200
+    }
+  ],
+  "api_unit_tests": {
+    "passed": 7,
+    "real_backend": false
+  }
+}
