@@ -1,6 +1,17 @@
 document.addEventListener('DOMContentLoaded', () => {
     const originalTitle = document.title;
     const translations = {
+        "UK–Korea Legal Training and Professional Exchange": "한영 법무연수 및 전문직 교류",
+        "These proposed tracks are open for expressions of interest from individuals and partner institutions. Please tell us your preferred track and how you would like to participate.": "개인과 협력기관의 참여 의향을 받습니다. 희망 분야와 참여 또는 협력 방식을 알려주세요.",
+        "Express interest in training or partnership": "연수 참여·협력 문의",
+        "Law schools and early careers": "로스쿨과 예비 법조인",
+        "Explore joint seminars, mentoring and study visits for law students and trainees.": "로스쿨 학생과 수습 법조인을 위한 공동 세미나, 멘토링 및 방문연수를 추진합니다.",
+        "Lawyers and legal professionals": "변호사와 법률 전문직",
+        "Develop comparative practice workshops and peer exchanges for solicitors, barristers, Korean lawyers and judicial scriveners.": "영국과 한국의 변호사 및 법무사를 대상으로 비교법 실무 워크숍과 교류를 추진합니다.",
+        "Judges and prosecutors": "판사와 검사",
+        "Explore court visits and professional exchanges with the relevant institutions.": "관련 기관과 법원 방문 및 판사·검사 교류를 협의합니다.",
+        "Professionals and businesses": "전문직과 기업",
+        "Explore UK study and business opportunities with Korean professionals, including estate agents, and with UK and Korean businesses.": "공인중개사 등 한국 전문직 및 한영 기업과 영국 연수·유학·사업 협력 기회를 모색합니다.",
         'Home': '홈',
         'About': '협회소개',
         'Membership': '회원가입',
