@@ -279,6 +279,51 @@ document.addEventListener('DOMContentLoaded', () => {
         'A network for UK–Korea legal professionals': '한국과 영국을 잇는 법률 전문가 네트워크',
         'Cooperation and peace through law': '법을 통한 협력과 평화'
     });
+    Object.assign(translations, {
+    "2027 UK–Korea Legal Training & Professional Exchange": "2027 한영 법률실무 연수 및 전문인 교류",
+    "London · 7–14 February 2027 (proposed)": "런던 · 2027년 2월 7~14일(잠정)",
+    "A proposed pilot programme for legal education, comparative practice, mentoring and long-term cooperation between the UK and Korea.": "한영 법률교육, 비교법 실무, 멘토링 및 장기 교류를 위한 시범 연수 프로그램입니다.",
+    "Programme details": "프로그램 안내",
+    "Register your interest": "참가 의향 등록",
+    "Programme in development": "프로그램 준비 중",
+    "All dates, visits, participation arrangements and fees are provisional. This is an expression of interest, not a confirmed booking or a request for payment.": "일정, 방문기관, 참여 조건 및 참가비는 모두 잠정적입니다. 참가 의향을 확인하는 절차이며, 참가 확정이나 결제 요청이 아닙니다.",
+    "Who it is for": "참가 대상",
+    "Law students and trainees": "로스쿨·법학과 학생 및 수습 법조인",
+    "Students, trainees and future legal professionals interested in comparative law and professional development.": "비교법과 전문성 개발에 관심 있는 학생, 수습 법조인 및 예비 법조인.",
+    "Practising legal professionals": "현직 법률전문가",
+    "Lawyers and other legal professionals interested in cross-border legal practice and peer exchange.": "국경 간 법률실무와 전문가 교류에 관심 있는 변호사 및 법률전문가.",
+    "Partner institutions": "협력기관",
+    "Law schools, professional bodies and legal organisations interested in education, mentoring or institutional exchange.": "교육·멘토링·기관 교류에 관심 있는 로스쿨, 법조 전문단체 및 법률기관.",
+    "Proposed programme outline": "잠정 프로그램 구성",
+    "Sunday 7 February": "2월 7일(일)",
+    "Arrival and orientation": "도착 및 오리엔테이션",
+    "Monday 8 February": "2월 8일(월)",
+    "Justice system and legal professions": "영국 사법제도 및 법조 직역",
+    "Tuesday 9 February": "2월 9일(화)",
+    "Professional regulation and qualification routes": "전문직 규제 및 법조자격 취득 과정",
+    "Wednesday 10 February": "2월 10일(수)",
+    "Courts, advocacy and comparative practice": "법원, 변론 및 비교법 실무",
+    "Thursday 11 February": "2월 11일(목)",
+    "International commercial law and legal education": "국제 기업법 및 법률교육",
+    "Friday 12 February": "2월 12일(금)",
+    "Dispute resolution and professional exchange": "분쟁해결 실무 및 전문가 교류",
+    "Saturday 13 February": "2월 13일(토)",
+    "Mentoring, comparative law discussions and networking": "멘토링, 비교법 토론 및 네트워킹",
+    "Sunday 14 February": "2월 14일(일)",
+    "Departure": "출국",
+    "How to take part": "참여 방법",
+    "Individuals": "개인 참가자",
+    "Please tell us your institution, professional or student status, interests and preferred participation dates.": "소속기관, 전문직 또는 학생 여부, 관심 분야, 희망 참가 일정을 알려 주세요.",
+    "Institutions": "기관 참가자",
+    "Please tell us about your organisation, anticipated group size and areas of potential collaboration.": "소속기관, 예상 참가 인원 및 희망 협력 분야를 알려 주세요.",
+    "Express institutional interest": "기관 참여 의향 등록",
+    "Programme arrangements, participation requirements, costs and any partner involvement will be announced once confirmed. Do not book travel or send payment on the basis of this provisional outline.": "세부 운영방식, 참여요건, 참가비 및 협력기관은 확정 후 공지합니다. 본 잠정 일정만을 근거로 항공·숙박을 예약하거나 비용을 송금하지 마십시오.",
+    "Legal training and exchange programme 2027": "2027 국제법률연수 및 교류 프로그램",
+    "Explore the proposed London programme and express interest as an individual or institution.": "런던에서 추진하는 잠정 연수 프로그램을 살펴보고 개인 또는 기관으로 참가 의향을 등록하세요.",
+    "View the 2027 programme": "2027년 연수 안내 보기",
+    "Legal Training 2027": "2027 국제법률연수",
+    "For legal training enquiries, please include your organisation or university, professional or student status, your interests, and whether you are enquiring on behalf of a group. Please do not send passport details or payment.": "국제법률연수 문의 시 소속기관 또는 대학, 전문직·학생 여부, 관심 분야 및 단체 참가 여부를 알려 주세요. 여권 정보나 참가비를 보내지 마십시오."
+});
     const normalize = value => value.replace(/\s+/g, ' ').trim();
     document.documentElement.classList.add('js-enabled');
     const stored = key => { try { return localStorage.getItem(key); } catch { return null; } };
@@ -320,7 +365,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ['aria-label','alt'].filter(attr=>el.hasAttribute(attr)).map(attr=>[el,attr,el.getAttribute(attr)]));
     let currentLanguage = 'en';
     let refreshDynamic = () => {};
-    const koreanTitles = {'index':'한영변호사협회','about':'협회소개','membership':'회원가입','activities':'주요사업','resources':'자료실','contact':'문의','legal':'법적 고지 및 개인정보 보호','thank-you':'감사합니다'};
+    const koreanTitles = {'index':'한영변호사협회','about':'협회소개','membership':'회원가입','activities':'주요사업','resources':'자료실','contact':'문의','legal':'법적 고지 및 개인정보 보호','thank-you':'감사합니다','training-2027':'2027 한영 법률실무 연수 및 전문인 교류'};
     const setLanguage = language => {
         language = language === 'en' ? 'en' : 'ko';
         currentLanguage = language;
@@ -390,8 +435,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const subject = document.getElementById('subject');
     const topic = new URLSearchParams(location.search).get('topic');
-    const mappedTopic = {membership:'Membership Application', welfare:'Welfare / grievance contact request', partnership:'Partnership Proposal'}[topic];
+    const mappedTopic = {membership:'Membership Application', welfare:'Welfare / grievance contact request', partnership:'Partnership Proposal',training:'Legal Training 2027'}[topic];
     if (subject && mappedTopic) subject.value = mappedTopic;
+    const trainingGuidance = document.getElementById('training-guidance');
+    if (subject && trainingGuidance) {
+        const updateTrainingGuidance = () => {
+            const active = subject.value === 'Legal Training 2027';
+            trainingGuidance.hidden = !active;
+            document.getElementById('message').setAttribute('aria-describedby', active ? 'training-guidance' : 'message-guidance');
+        };
+        subject.addEventListener('change', updateTrainingGuidance);
+        updateTrainingGuidance();
+    }
     const membershipCategory = document.getElementById('membership-category');
     if (subject && membershipCategory) {
         const updateRequired = () => { membershipCategory.required = subject.value === 'Membership Application'; };
