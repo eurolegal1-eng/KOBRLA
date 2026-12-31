@@ -324,6 +324,58 @@ document.addEventListener('DOMContentLoaded', () => {
     "Legal Training 2027": "2027 국제법률연수",
     "For legal training enquiries, please include your organisation or university, professional or student status, your interests, and whether you are enquiring on behalf of a group. Please do not send passport details or payment.": "국제법률연수 문의 시 소속기관 또는 대학, 전문직·학생 여부, 관심 분야 및 단체 참가 여부를 알려 주세요. 여권 정보나 참가비를 보내지 마십시오."
 });
+    Object.assign(translations, {
+  "Leadership": "운영진",
+  "Robert Dongsung Kim": "김동성 (Robert Dongsung Kim)",
+  "Chair of KOBRLA": "한영변호사협회 회장",
+  "Other officer and committee profiles will be published when their appointments and public profile details have been confirmed.": "다른 임원 및 위원회 구성원은 임명 및 공개 약력 확인 후 게시합니다.",
+  "Committees and governance": "위원회 및 운영체계",
+  "Learn about the Association’s governance and committee responsibilities, or enquire about contributing to its work.": "협회의 조직 및 위원회 담당 업무를 확인하고 활동 참여를 문의하세요.",
+  "Association governance": "협회 운영체계",
+  "Enquire about membership": "회원 가입 문의",
+  "Association announcements": "협회 공지사항",
+  "31 December 2026": "2026년 12월 31일",
+  "2027 legal training and professional exchange": "2027 한영 법률실무 연수 및 전문인 교류",
+  "The proposed London programme for 7–14 February 2027 is now available. Individual and institutional expressions of interest are invited; arrangements remain provisional.": "2027년 2월 7~14일 런던 잠정 연수 프로그램을 공개했습니다. 개인과 기관의 참가 의향을 받고 있으며 세부 일정은 잠정적입니다.",
+  "View programme": "프로그램 보기",
+  "Official website launch": "공식 홈페이지 개설",
+  "Explore the Association’s mission, membership, activities and contact routes.": "협회 설립 목적, 회원 안내, 주요 활동 및 문의 방법을 살펴보세요.",
+  "Share an update": "소식 제안",
+  "Members and partner organisations may suggest relevant announcements, event reports and educational opportunities for editorial review.": "회원과 협력기관은 관련 공지, 행사 결과 및 교육 기회를 검토용으로 제안할 수 있습니다.",
+  "Submit a news suggestion": "소식 제안하기",
+  "Take part in UK–Korea legal cooperation": "한영 법률교류 참여",
+  "Build lasting professional relationships, share expertise and develop practical experience through continued cooperation.": "지속적인 협력을 통해 전문적 관계를 형성하고 전문성을 공유하며 실무 경험을 쌓습니다.",
+  "Legal professionals and mentors": "법률 전문가 및 멘토",
+  "Offer mentoring, comparative-law seminars, research or peer exchange.": "멘토링, 비교법 세미나, 연구 및 전문가 교류를 제안합니다.",
+  "Students and early-career professionals": "학생 및 예비 법조인",
+  "Express interest in mentoring, training, research projects and career development.": "멘토링, 교육, 연구 프로젝트 및 진로 개발에 참가 의향을 등록합니다.",
+  "Law schools and institutions": "로스쿨 및 협력기관",
+  "Propose joint visits, workshops, educational exchanges and long-term partnerships.": "공동 방문, 워크숍, 교육교류 및 장기 협력을 제안합니다.",
+  "Project proposals": "공동 프로젝트 제안",
+  "Suggest a seminar, comparative-law study, public legal education or joint professional project.": "세미나, 비교법 연구, 공익 법률교육 또는 공동 전문 프로젝트를 제안합니다.",
+  "How it works": "참여 절차",
+  "Express interest or describe your project idea.": "참여 의향 또는 프로젝트 아이디어를 제출합니다.",
+  "The Association reviews suitability and potential collaborators.": "협회가 적합성과 협력 가능성을 검토합니다.",
+  "For agreed projects, participants receive a defined scope and confirmed arrangements.": "합의된 프로젝트의 범위와 참여 조건을 확정합니다.",
+  "Completed projects may support future learning and development, subject to confidentiality and permissions.": "완료한 활동은 기밀유지와 공개 허용 범위에서 학습 및 전문성 개발에 활용할 수 있습니다.",
+  "Expression of interest does not guarantee membership, employment, work experience or funding. Do not submit confidential client material, identification documents or payment.": "참여 의향 등록이 회원 승인, 취업, 실무 경험 또는 자금 지원을 보장하지 않습니다. 의뢰인 기밀자료, 신분증 또는 비용을 제출하지 마십시오.",
+  "Join the talent network": "인재 네트워크 참여 신청",
+  "Propose a project": "프로젝트 제안하기",
+  "Our team": "운영진 소개",
+  "Leadership and governance": "운영진 및 협회 운영체계",
+  "News & updates": "뉴스 및 공지",
+  "Association news and opportunities": "협회 소식 및 전문 교류 기회",
+  "Legal talent & project network": "법률 인재풀 및 프로젝트 네트워크",
+  "Mentoring, education and professional collaboration": "멘토링, 교육 및 전문 프로젝트 협력",
+  "All news & updates": "모든 뉴스 및 공지",
+  "Meet our team": "운영진 소개",
+  "Explore the legal talent network": "법률 인재 네트워크 살펴보기",
+  "Discover the continuing UK–Korea legal talent and project network.": "지속적인 한영 법률 인재풀 및 프로젝트 네트워크를 확인하세요.",
+  "Legal Talent Network": "법률 인재풀 참여",
+  "Legal Project Proposal": "공동 법률 프로젝트 제안",
+  "News Suggestion": "뉴스 및 공지 제안",
+  "For talent, project or news enquiries, please include your organisation or role, your idea or interests, and how you wish to contribute. Do not send confidential case information or identification documents.": "인재풀·프로젝트·뉴스 문의 시 소속 또는 역할, 관심 분야 또는 제안 내용, 희망 참여 방식을 알려 주세요. 사건 기밀정보나 신분증을 보내지 마십시오."
+});
     const normalize = value => value.replace(/\s+/g, ' ').trim();
     document.documentElement.classList.add('js-enabled');
     const stored = key => { try { return localStorage.getItem(key); } catch { return null; } };
@@ -365,7 +417,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ['aria-label','alt'].filter(attr=>el.hasAttribute(attr)).map(attr=>[el,attr,el.getAttribute(attr)]));
     let currentLanguage = 'en';
     let refreshDynamic = () => {};
-    const koreanTitles = {'index':'한영변호사협회','about':'협회소개','membership':'회원가입','activities':'주요사업','resources':'자료실','contact':'문의','legal':'법적 고지 및 개인정보 보호','thank-you':'감사합니다','training-2027':'2027 한영 법률실무 연수 및 전문인 교류'};
+    const koreanTitles = {'index':'한영변호사협회','about':'협회소개','membership':'회원가입','activities':'주요사업','resources':'자료실','contact':'문의','legal':'법적 고지 및 개인정보 보호','thank-you':'감사합니다','training-2027':'2027 한영 법률실무 연수 및 전문인 교류','team':'운영진 소개','news':'뉴스 및 공지','talent':'법률 인재풀 및 프로젝트 네트워크'};
     const setLanguage = language => {
         language = language === 'en' ? 'en' : 'ko';
         currentLanguage = language;
@@ -435,7 +487,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const subject = document.getElementById('subject');
     const topic = new URLSearchParams(location.search).get('topic');
-    const mappedTopic = {membership:'Membership Application', welfare:'Welfare / grievance contact request', partnership:'Partnership Proposal',training:'Legal Training 2027'}[topic];
+    const mappedTopic = {membership:'Membership Application', welfare:'Welfare / grievance contact request', partnership:'Partnership Proposal',training:'Legal Training 2027',talent:'Legal Talent Network',project:'Legal Project Proposal',editorial:'News Suggestion'}[topic];
     if (subject && mappedTopic) subject.value = mappedTopic;
     const trainingGuidance = document.getElementById('training-guidance');
     if (subject && trainingGuidance) {
@@ -446,6 +498,15 @@ document.addEventListener('DOMContentLoaded', () => {
         };
         subject.addEventListener('change', updateTrainingGuidance);
         updateTrainingGuidance();
+    }
+    const networkGuidance = document.getElementById('network-guidance');
+    if (subject && networkGuidance) {
+        const updateNetworkGuidance = () => {
+            const active = ['Legal Talent Network','Legal Project Proposal','News Suggestion'].includes(subject.value);
+            networkGuidance.hidden = !active;
+            if (active) document.getElementById('message').setAttribute('aria-describedby','network-guidance');
+        };
+        subject.addEventListener('change',updateNetworkGuidance);updateNetworkGuidance();
     }
     const membershipCategory = document.getElementById('membership-category');
     if (subject && membershipCategory) {
