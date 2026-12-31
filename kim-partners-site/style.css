@@ -793,3 +793,12 @@ h1, h2, h3, h4 {
   .hero-bg img { position:absolute; height:100%; }
   .lang-ko .hero-title { font-size:clamp(1.55rem,5vw,2.2rem); }
 }
+
+/* 2027 programme: accessible, narrow-screen responsive timeline */
+.training-highlight { border-left: 4px solid var(--color-accent); padding: 1.5rem; background: #fff; }
+.training-highlight p { margin: .75rem 0 1rem; }
+.training-timeline { margin: 1.25rem 0 0; padding: 0; list-style: none; border-top: 1px solid #dcdfe4; }
+.training-timeline li { display: grid; grid-template-columns: minmax(170px, 30%) 1fr; gap: .75rem 1.5rem; padding: 1rem .5rem; border-bottom: 1px solid #dcdfe4; }
+.training-timeline strong { font-weight: 600; }
+#training-guidance[hidden] { display: none; }
+@media (max-width: 600px) { .training-timeline li { grid-template-columns: 1fr; gap: .25rem; } .training-highlight { padding: 1rem; } }
