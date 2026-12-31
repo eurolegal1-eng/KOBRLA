@@ -802,3 +802,5 @@ h1, h2, h3, h4 {
 .training-timeline strong { font-weight: 600; }
 #training-guidance[hidden] { display: none; }
 @media (max-width: 600px) { .training-timeline li { grid-template-columns: 1fr; gap: .25rem; } .training-highlight { padding: 1rem; } }
+
+#network-guidance[hidden]{display:none}.section-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}.news-details time{display:block;color:var(--color-text-light);margin-bottom:.5rem}.news-details .btn{margin-top:.75rem}
