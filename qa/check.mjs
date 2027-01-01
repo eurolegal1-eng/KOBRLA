@@ -1,0 +1,24 @@
+import {JSDOM} from 'jsdom';import fs from 'node:fs';import assert from 'node:assert/strict';
+const root=new URL('../kim-partners-site/',import.meta.url).pathname;
+const html=fs.readFileSync(root+'upgrade-review.html','utf8');
+const dom=new JSDOM(html,{url:'https://example.invalid/upgrade-review.html',runScripts:'outside-only',pretendToBeVisual:true});
+const {window:w}=dom;await new Promise(resolve=>w.addEventListener('load',resolve));
+w.HTMLElement.prototype.scrollIntoView=function(){};let errors=[];w.addEventListener('error',e=>errors.push(e.message));
+w.eval(fs.readFileSync(root+'main.js','utf8'));const inline=[...w.document.querySelectorAll('script:not([src])')].map(x=>x.textContent);inline.forEach(s=>w.eval(s));w.document.dispatchEvent(new w.Event('DOMContentLoaded'));
+const d=w.document;let passed=[];function check(name,fn){fn();passed.push(name)}
+check('Initialization no errors',()=>assert.deepEqual(errors,[]));
+check('Five navigation buttons',()=>assert.equal(d.querySelectorAll('#nav button').length,5));
+for(let i=0;i<5;i++)check('Menu '+['home','join','team','programmes','account'][i],()=>{d.querySelectorAll('#nav button')[i].click();assert.equal(d.querySelectorAll('.review-pane.active').length,1);assert.equal(d.querySelector('.review-pane.active').id,['home','join','team','programmes','account'][i]);});
+for(const b of d.querySelectorAll('[data-review-target]'))check('CTA '+b.dataset.reviewTarget,()=>{b.click();assert.equal(d.querySelector('.review-pane.active').id,b.dataset.reviewTarget)});
+check('English content and original menu',()=>{d.querySelector('[data-lang="en"]').click();assert.equal(d.documentElement.lang,'en');assert.equal(d.querySelector('#nav button').textContent,'Home');assert.equal(d.querySelector('#join h2').textContent,'Membership application and agreement');});
+check('Korean content and persistence',()=>{d.querySelector('[data-lang="ko"]').click();assert.equal(d.querySelector('#nav button').textContent,'홈');assert.equal(w.localStorage.getItem('kobrla-language'),'ko');});
+check('Required fields reject empty form',()=>assert.equal(d.querySelector('#apply').checkValidity(),false));
+check('Email invalid',()=>{d.querySelector('#apply input[required]').value='Test';d.querySelector('input[type=email]').value='bad';assert.equal(d.querySelector('input[type=email]').checkValidity(),false)});
+for(const v of ['30','20','5','institution'])check('Fee '+v,()=>{d.querySelector('#tier').value=v;d.querySelector('#tier').dispatchEvent(new w.Event('change'));assert.match(d.querySelector('#fee').textContent,v==='institution'?/별도 협의/:new RegExp('£'+v))});
+check('Mandatory agreement blocks progression',()=>{d.querySelector('input[type=email]').value='test@example.invalid';assert.equal(d.querySelector('#apply').checkValidity(),false)});
+check('Optional consents not required',()=>{d.querySelector('input[type=checkbox][required]').checked=true;assert.equal(d.querySelector('#apply').checkValidity(),true);assert.equal([...d.querySelectorAll('input[type=checkbox]')].filter(x=>!x.required).every(x=>!x.checked),true)});
+check('Demo submit no real contract',()=>{d.querySelector('#apply').dispatchEvent(new w.Event('submit',{cancelable:true}));assert.match(d.querySelector('#result').textContent,/발생하지 않았/)});
+check('Original mobile navigation toggle',()=>{d.querySelector('.mobile-menu-btn').click();assert.equal(d.querySelector('.mobile-menu-btn').getAttribute('aria-expanded'),'true');assert.equal(d.querySelector('.nav').classList.contains('nav-active'),true)});
+check('No inline undefined handlers',()=>assert.equal(d.querySelectorAll('[onclick]').length,0));
+check('No form transmission attributes',()=>{assert.equal(d.querySelector('#apply').hasAttribute('data-netlify'),false);assert.equal(d.querySelector('#apply').hasAttribute('action'),false)});
+assert.deepEqual(errors,[]);console.log(JSON.stringify({passed:passed.length,checks:passed,errors,limits:['DOM emulation only; not a rendered desktop/mobile browser','No real database, email, payment or contract acceptance tested']},null,2));w.close();
