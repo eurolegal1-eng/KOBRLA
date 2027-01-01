@@ -13,3 +13,8 @@ This branch rebases only the staff portal onto the latest website, keeping the 2
 3. Test duplicate approval, duplicate/partial payment, renewals, and audit attribution. Review data minimisation (RPC return columns), retention, privacy notice, processor terms, verified backup/restore. No real data import or public intake until approved.
 4. Public membership currently routes to contact; no automatic ingestion or email delivery validation. Keep existing contact and website intact.
 5. Remove preview notice only after gates are documented and Robert authorises production.
+
+## Further schema findings
+- Unique constraints exist on application-to-member, payment reference and member/year subscription; audit triggers exist for inserts, updates and deletes on applications, members, payments and subscriptions. Behaviour and actor attribution remain to be tested.
+- The members category constraint only supports full, associate and student; institutional onboarding needs a separately approved fee and schema workflow before it can be automated.
+- The payment RPC validates positivity and duplicate references but does not enforce a remaining-balance ceiling. Decide whether credits/overpayments should be accepted and record an explicit policy before server-side changes.
